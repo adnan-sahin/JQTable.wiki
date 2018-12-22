@@ -14,6 +14,7 @@ You can see below how to use this plugin.
 <br/>
 ### Optional Parameters
 **pageSize**:It is used to view how many rows in a page.
+<br/>
 **pageNumberSize**:It is used to view count of numbers at the bottom
 <br/>
 <br/>
