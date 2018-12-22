@@ -5,7 +5,6 @@ This plugin was written by using Jquery libray.
 You can see below how to use this plugin.
 <br/>
 <br/>
-   Javascript:
 <br/>
   ` $(function () {`
       `$(".tblEmployee").JQTable({ pageSize: 8, pageNumberSize: 4 });`
