@@ -3,9 +3,10 @@ Welcome to the JQTable wiki!
 This plugin was written by using jquery libray.
 You can see below how to use this plugin.
    Javascript:
-   $(function () {
-      $(".tblEmployee").JQTable({ pageSize: 8, pageNumberSize: 4 });
-    });
+  ` $(function () {`
+      `$(".tblEmployee").JQTable({ pageSize: 8, pageNumberSize: 4 });`
+    `});`
+<br/>
 HTML:
  <table class="tblEmployee">
     <thead>
