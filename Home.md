@@ -1,7 +1,9 @@
 Welcome to the JQTable wiki!
 
 This plugin was written by using jquery libray.
+ <br/>
 You can see below how to use this plugin.
+<br/>
    Javascript:
   ` $(function () {`
       `$(".tblEmployee").JQTable({ pageSize: 8, pageNumberSize: 4 });`
