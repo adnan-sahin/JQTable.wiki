@@ -12,4 +12,9 @@ You can see below how to use this plugin.
     `});`
 <br/>
 <br/>
+### Optional Parameters
+**pageSize**:It is used to view how many rows in a page.
+**pageNumberSize**:It is used to view count of numbers at the bottom
+<br/>
+<br/>
 <img src="https://i.ibb.co/jZmSPr9/Capture-v1.png" alt="Capture-v1" border="0">
