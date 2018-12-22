@@ -4,10 +4,13 @@ This plugin was written by using jquery libray.
  <br/>
 You can see below how to use this plugin.
 <br/>
+<br/>
    Javascript:
+<br/>
   ` $(function () {`
       `$(".tblEmployee").JQTable({ pageSize: 8, pageNumberSize: 4 });`
     `});`
+<br/>
 <br/>
 HTML:
  <table class="tblEmployee">
