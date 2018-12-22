@@ -1,6 +1,6 @@
 Welcome to the JQTable wiki!
 
-This plugin was written by using jquery libray.
+This plugin was written by using Jquery libray.
  <br/>
 You can see below how to use this plugin.
 <br/>
