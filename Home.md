@@ -20,4 +20,4 @@ You can see below how to use this plugin.
 
 **Demo:**
 <br/>
-[Demo Link](https://codepen.io/adnan-sahin/pen/MzZrJw)
+[https://codepen.io/adnan-sahin/pen/MzZrJw](https://codepen.io/adnan-sahin/pen/MzZrJw)
