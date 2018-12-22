@@ -10,7 +10,6 @@ You can see below how to use this plugin.
       `$(".tblEmployee").JQTable({ pageSize: 8, pageNumberSize: 4 });`
     `});`
 <br/>
-<br/>
 ### Optional Parameters
 **pageSize**: It is used to view how many rows in a page.
 <br/>
