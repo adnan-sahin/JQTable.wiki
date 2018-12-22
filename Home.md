@@ -12,4 +12,4 @@ You can see below how to use this plugin.
     `});`
 <br/>
 <br/>
-![](https://ibb.co/TRWTZC1)
+<img src="https://ibb.co/TRWTZC1" alt="" />
