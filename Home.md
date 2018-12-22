@@ -12,4 +12,4 @@ You can see below how to use this plugin.
     `});`
 <br/>
 <br/>
-<img src="https://i.ibb.co/TRWTZC1/Capture.png" alt="Capture">
+<img src="https://i.ibb.co/jZmSPr9/Capture-v1.png" alt="Capture-v1" border="0">
